@@ -1,119 +1,54 @@
-# 👋 Hi, I'm Hussain Vali
+# 👋 Hi, I'm Dudekula Hussain Vali
 
 ### 🎓 B.Tech CSM Student | 🤖 AI & Machine Learning Enthusiast | 💻 Python Developer
 
 ---
 
-## 🚀 About Me
-
+### 🚀 About Me
 - 🎓 Pursuing **B.Tech in Computer Science & Machine Learning**
 - 🤖 Passionate about **Artificial Intelligence & Machine Learning**
 - 🌱 Currently learning **Deep Learning, React.js, FastAPI, Computer Vision**
-- 💻 Love building AI and Full Stack projects
+- 💻 Love building AI and Full-Stack projects
 - 📚 Preparing for Software Developer & AI/ML placements
-- 🎯 Goal: Become an AI Engineer
+- 🎯 **Goal:** Become an AI Engineer
 
 ---
 
-## 💻 Skills
+### 💻 Tech Stack
 
-### 👨‍💻 Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
-
----
-
-### 🌐 Frontend
-
-- HTML5
-- CSS3
-- Bootstrap
-- React.js
+| Category | Technologies / Frameworks |
+| :--- | :--- |
+| **Languages** | Python, Java, C, C++, JavaScript |
+| **Frontend** | HTML5, CSS3, Bootstrap, React.js |
+| **Backend** | Node.js, Express.js, FastAPI |
+| **AI & ML** | NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow, OpenCV, YOLO |
+| **Databases** | MySQL, MongoDB |
+| **Tools** | Git, GitHub, VS Code, PyCharm, Jupyter Notebook, Postman |
 
 ---
 
-### ⚙️ Backend
-
-- Node.js
-- Express.js
-- FastAPI
-
----
-
-### 🤖 AI & Machine Learning
-
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Scikit-learn
-- TensorFlow
-- OpenCV
-- YOLO
+### 🚀 Projects
+- **🤖 AI Chatbot** – Conversational Python chatbot with interactive GUI.
+- **✋ Hand Gesture Controller** – Computer vision tool to control games using gestures.
+- **😊 Emotion Detection** – AI-based facial emotion recognition model.
+- **🌐 Portfolio Website** – Responsive personal portfolio built with React.
+- **📊 Machine Learning Projects** – Applied prediction and classification models.
 
 ---
 
-### 🗄️ Databases
-
-- MySQL
-- MongoDB
-
----
-
-### 🛠️ Tools
-
-- Git
-- GitHub
-- VS Code
-- PyCharm
-- Jupyter Notebook
-- Postman
+### 📈 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hussainvalidudekula447-bit&show_icons=true&theme=radial" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hussainvalidudekula447-bit&layout=compact&theme=radial" alt="Top Languages" />
+</p>
 
 ---
 
-# 🚀 Projects
-
-## 🤖 AI Chatbot
-Python chatbot with GUI.
-
-## ✋ Hand Gesture Controller
-Control games using hand gestures.
-
-## 😊 Emotion Detection
-AI-based facial emotion recognition.
-
-## 🌐 Portfolio Website
-Responsive portfolio using React.
-
-## 📊 Machine Learning Projects
-Prediction and classification models.
+### 🌐 Connect With Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](YOUR_INSTAGRAM_URL)
 
 ---
 
-# 📈 GitHub Stats
-
-![Hussain's GitHub Stats](https://github-readme-stats.vercel.app/api?username=hussainvalidudekula447-bit&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hussainvalidudekula447-bit&layout=compact&theme=tokyonight)
-
----
-
-# 🌐 Connect With Me
-
-- 💼 LinkedIn: YOUR_LINKEDIN_URL
-- 📧 Email: your-email@gmail.com
-- 📷 Instagram: YOUR_INSTAGRAM_URL
-
----
-
-## 💡 Quote
-
-> "Consistency beats talent when talent doesn't work consistently."
-
----
-
-⭐ Thanks for visiting my profile!
+> *"Consistency beats talent when talent doesn't work consistently."*
